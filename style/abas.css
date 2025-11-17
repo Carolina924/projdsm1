@@ -1,0 +1,291 @@
+body {
+    background-color: white;
+}
+
+header h1 {
+    color: white;
+}
+
+
+.abertura {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.abertura img {
+    width: 100%;
+    max-width: 700px;
+}
+
+#menu3 body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f8ff;
+  margin: 0;
+  padding: 20px;
+}
+
+#menu3 header {
+  background-color: #000000;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+#menu3 main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#menu3 .top-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+#menu3 .box {
+  flex: 1;
+  background: rgb(196, 196, 209);
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#menu3 h2 {
+  color: #1b1d1e;
+  margin-bottom: 10px;
+}
+
+#menu3 form {
+  display: flex;
+  flex-direction: column;
+}
+
+#menu3 label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+#menu3 input, #menu3 textarea, #menu3 select {
+  padding: 10px;
+  margin-top: 4px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  font-size: 15px;
+  width: 100%;
+}
+
+#menu3 input:focus, #menu3 textarea:focus {
+  border-color: #101214;
+  outline: none;
+}
+
+#menu3 .declaracao {
+  background: rgb(196, 196, 209);
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#menu3 button {
+  margin-top: 15px;
+  background-color: #090a0b;
+  color: rgb(243, 241, 241);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#menu3 button:hover {
+  background-color: #fcfcfc;
+}
+
+#menu5 h3 {
+    color: white;
+}
+
+#menu5 .carousel-inner .row .col img {
+    width: 90px;
+    height: 200px;
+}
+
+#menu5 #carouselVingadores,
+#menu5 #carouselQuarteto,
+#menu5 #carouselXmen {
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgb(58, 6, 107);
+    margin: 2rem auto;
+}
+
+#menu5 #carouselVingadores h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2.3rem;
+    text-align: center;
+}
+
+#menu5 #carouselVingadores {
+    background-color: rgb(93, 19, 135);
+    border: 2px solid rgb(71, 71, 109);
+    box-shadow: 0 4px 15px rgb(98, 53, 150);
+}
+
+#menu5 #carouselQuarteto h3 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 3rem;
+    text-align: center;
+}
+
+#menu5 #carouselQuarteto {
+    background-color: rgb(80, 47, 169);
+    border: 2px solid rgb(80, 47, 169);
+    box-shadow: 0 4px 20px rgb(96, 96, 218);
+}
+
+#menu5 #carouselXmen h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 3rem;
+    text-align: center;
+}
+
+#menu5 #carouselXmen {
+    background-color: rgb(80, 28, 132);
+    border: 2px solid rgb(0, 0, 0);
+    box-shadow: 0 4px 20px blue;
+}
+
+/* carrossel geral */
+#menu5 .carousel-track {
+    display: flex;
+    gap: 20px;
+    animation: mover 20s linear infinite;
+}
+
+#menu5 .carousel-track img {
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s;
+}
+
+#menu5 .carousel-track img:hover {
+    transform: scale(1.1);
+}
+
+@keyframes mover {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+
+#menu7 body {
+  font-family:'oswald', sans-serif;
+  color: rgb(21, 12, 12);
+  margin: 0;
+  padding: 0;
+  background-color: rgb(54, 18, 131);
+}
+
+#menu7 header {
+  background-color: #682cc9;
+  text-align: center;
+  border: 2px solid black;
+  padding: 1.5vw 0;      
+  margin-bottom: 2vw;   
+}
+
+#menu7 #menu {
+  background-color: #6c42b0;
+  padding: 10px;
+  border-radius: 8px;
+  width: 100%;
+}
+
+#menu7 h1 {
+  background-color: #9163db;
+  padding: 10px;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#menu7 #barra-buscar {
+  background-color: #9163db;
+  padding: 5px;
+  border-radius: 8px;
+  width: 45%;
+  margin: 10px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#menu7 ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+#menu7 li a {
+  text-decoration: none;
+  color: black;
+  font-weight: bolder;
+  transition: color 0.3s;
+}
+
+#menu7 li a:hover {
+  color: white;
+}
+
+#menu7 #secao, #menu7 #secao1 {
+  background-color: #061350;
+  padding: 2vw;
+  text-align: center;
+  border-radius: 20px;
+  margin: 20px auto;
+  max-width: 1200px;
+}
+
+#menu7 #secao h2, #menu7 #secao1 h2 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+#menu7 .container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin: 0 auto;
+}
+
+#menu7 .lado-direito figure, #menu7 #secao1 figure {
+  margin: 15px;
+  display: inline-block;
+  width: 150px;
+  text-align: center;
+} 
+
+#menu7 .lado-direito img, #menu7 #secao1 img {
+  width: 100%;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+    
+#menu7 .lado-direito img:hover, #menu7 #secao1 img:hover {
+  box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.8);
+}

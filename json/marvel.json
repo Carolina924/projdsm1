@@ -1,0 +1,27 @@
+{
+  "vingadores": [
+    "capitao.jpg",
+    "gavião_arqueiro.jpg",
+    "homem_de_ferro.jpeg",
+    "hulk.jpg",
+    "thor.jpg",
+    "viuva_negra.jpg"
+  ],
+
+  "quarteto": [
+    "coisa.jpg",
+    "homem_elastico.jpg",
+    "Invisible_Woman.jpg",
+    "surfista.jpg",
+    "tocha_humana.jpg"
+  ],
+
+  "xmen": [
+    "ciclope.jpg",
+    "fera.jpg",
+    "jean_grey.jpg",
+    "tempestade.jpg",
+    "vampira.jpg",
+    "wolverine.jpg"
+  ]
+}

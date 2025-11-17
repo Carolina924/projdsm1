@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro Postal</title>
+  <link rel="stylesheet" href="../style/cadastro-postal.css">
+</head>
+<body>
+  <header>
+    <h1>Cadastro Postal</h1>
+  </header>
+
+  <main>
+    <section class="top-section">
+      <!-- Remetente -->
+        <div class="box remetente">
+                <h2>Remetente</h2>
+            <form>
+                <label>Nome completo:</label>
+                <input type="text" name="nome_remetente">
+
+                <label>Endereço:</label>
+                <input type="text" name="endereco_remetente">
+
+                <div class="linha-endereço">
+                    <div class="campo">
+                        <label>N</label>
+                        <input type="text" name="numero_remetente">
+                    </div>
+
+                    <div class="campo">
+                        <label>Bairro:</label>
+                        <input type="text" name="bairro_remetente">
+                    </div>
+        </div>
+
+            <label>CEP:</label>
+            <input type="text" name="cep_remetente">
+        
+
+            <label for="estado_destinatario">Estado do Destinatário</label>
+            <select id="estado_destinatario" name="estado_destinatario">
+                <option value="">Selecione...</option>
+                <option value="AC">Acre</option>
+                <option value="AL">Alagoas</option>
+                <option value="Ap">Amapá</option>
+                <option value="AM">Amazonas</option>
+                <option value="BA">Bahia</option>
+                <option value="CE">Ceará</option>
+                <option value="DF">Distrito Federal</option>
+                <option value="ES">Espírito Santo</option>
+                <option value="GO">Goiás</option>
+                <option value="MA">Maranhão</option>
+                <option value="MT">Mato Grosso</option>
+                <option value="MS">Mato Grosso do Sul</option>
+                <option value="MG">Minas Gerais</option>
+                <option value="PA">Pará</option>
+                <option value="PB">Paraíba</option>
+                <option value="PR">Paraná</option>
+                <option value="PE">Pernanbuco</option>
+                <option value="PI">Piauí</option>
+                <option value="RJ">Rio de Janeiro</option>
+                <option value="RN">Rio Grande do Norte</option>
+                <option value="RS">Rio Grande do Sul</option>
+                <option value="RO">Rondônia</option>
+                <option value="RR">Roraima</option>
+                <option value="SC">Santa Catarina</option>
+                <option value="SP">São Paulo</option>
+                <option value="SE">Sergipe</option>
+                <option value="TO">Tocantins</option>
+            </select>
+
+            <label>Cidade:</label>
+            <input type="text" name="cidade_remetente">
+
+
+        </form>
+      </div>
+
+      <!-- Destinatário -->
+      <div class="box destinatario">
+        <h2>Destinatário</h2>
+        <form>
+          <label>Nome completo:</label>
+          <input type="text" name="nome_destinatario">
+
+          <label>Endereço:</label>
+          <input type="text" name="endereco_destinatario">
+
+            <div class="linha-endereco">
+                <div class="campo">
+                    <label>N</label>
+                    <input type="text" name="numero_remetente">
+                </div>
+
+                <div class="campo">
+                    <label>Bairro:</label>
+                    <input type="text" name="bairro_destinatario">
+                </div>
+            </div>
+
+                    <label>CEP:</label>
+                    <input type="text" name="cep_destinatario">
+                
+    <label for="estado_destinatario">Estado do Destinatário</label>
+                    <select id="estado_destinatario" name="estado_destinatario">
+                        <option value="">Selecione...</option>
+                        <option value="AC">Acre</option>
+                        <option value="AL">Alagoas</option>
+                        <option value="Ap">Amapá</option>
+                        <option value="AM">Amazonas</option>
+                        <option value="BA">Bahia</option>
+                        <option value="CE">Ceará</option>
+                        <option value="DF">Distrito Federal</option>
+                        <option value="ES">Espírito Santo</option>
+                        <option value="GO">Goiás</option>
+                        <option value="MA">Maranhão</option>
+                        <option value="MT">Mato Grosso</option>
+                        <option value="MS">Mato Grosso do Sul</option>
+                        <option value="MG">Minas Gerais</option>
+                        <option value="PA">Pará</option>
+                        <option value="PB">Paraíba</option>
+                        <option value="PR">Paraná</option>
+                        <option value="PE">Pernanbuco</option>
+                        <option value="PI">Piauí</option>
+                        <option value="RJ">Rio de Janeiro</option>
+                        <option value="RN">Rio Grande do Norte</option>
+                        <option value="RS">Rio Grande do Sul</option>
+                        <option value="RO">Rondônia</option>
+                        <option value="RR">Roraima</option>
+                        <option value="SC">Santa Catarina</option>
+                        <option value="SP">São Paulo</option>
+                        <option value="SE">Sergipe</option>
+                        <option value="TO">Tocantins</option>
+                    </select>
+
+
+          <label>Cidade:</label>
+          <input type="text" name="cidade_destinatario">
+
+        </form>
+      </div>
+    </section>
+
+    <!-- Declaração -->
+    <section class="declaracao">
+      <h2>Declaração de Conteúdo e Valor</h2>
+
+      <label>Descrição do conteúdo:</label>
+      <textarea name="descricao"></textarea>
+
+    <div class="linha">
+        <div class="campo">
+            <label>Valor declarado (R$):</label>
+            <input type="number" name="valor" placeholder="ex:1.00">
+        </div>
+    
+
+        <div class="campo">
+            <label>Tipo de Encomenda;</label>
+                <select name="tipo_encomenda">
+                    <option value="Selecione...">Selecione...</option>
+                    <option value="carta_simples">Carta Simples</option>
+                    <option value="carta_registrada">Carta Registrada com AR</option>
+                    <option value="sedex">Sedex</option>
+                    <option value="pac">Pac</option>
+                </select>
+        </div>
+    </div>
+
+
+      <label>Observações:</label>
+      <textarea name="observacoes" rows="5" placeholder="Digite aqui informações adicionais sobre a encomenda..."></textarea>
+
+
+      <div class="campo">
+                <label>Tipo de Embalagem</label>
+                <select name="tipo_embalagem">
+                    <option value="Selecione...">Selecione...</option>
+                    <option value="caixa_p">Caixa P</option>
+                    <option value="caixa_m">Caixa M</option>
+                    <Option value="caixa_g">Caixa G</Option>
+                    <option value="envelope_medio">Envelope Medio</option>
+                    <option value="envelope_grande">Envelope Grande</option>
+                    <option value="embalagem_propria">Embalagem Propria</option>
+                </select>
+
+            <div class="linha-dimensoes">
+                <div class="campo">
+                    <label for="altura">Altura (cm):</label>
+                    <input type="number" id="altura" name="altura">
+                </div>
+
+                <div>
+                    <label for="largura">Largura (cm):</label>
+                    <input type="number" id="largura" name="altura">
+                </div>
+
+                <div>
+                    <label for="comprimento">Comprimento (cm):</label>
+                    <input type="number" id="comprimento" name="comprimento">
+                </div>
+            </div>
+
+      </div>
+
+      <button type="submit">Salvar Dados</button>
+    </section>
+  </main>
+
+  
+</body>
+</html>

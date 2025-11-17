@@ -1,0 +1,136 @@
+
+
+body {
+    background-color: white;
+    color: white;
+    font-family:'oswald', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #682cc9;
+    text-align: center;
+    border: 2px solid black;
+    padding: 1.5vw 0;      
+    margin-bottom: 2vw;   
+}
+
+#menu {
+    background-color: #6c42b0;
+    padding: 10px;
+    border-radius: 8px;
+    width: 100%;
+}
+
+
+
+h1 {
+    background-color: #9163db;
+    padding: 10px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#barra-buscar {
+    background-color: #9163db;
+    padding: 5px;
+    border-radius: 8px;
+    width: 45%;
+    margin: 10px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+    transition: color 0.3s;
+}
+
+li a:hover {
+    color: white;
+}
+
+#secao, #secao1, #secao2 {
+    background-color: #061350;
+    padding: 2vw;
+    text-align: center;
+    border-radius: 20px;
+    margin: 20px auto;
+    max-width: 1200px;
+}
+
+#secao h2, #secao1 h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 0 auto;
+}
+
+.lado-direito figure, #secao1 figure{
+    margin: 15px;
+    display: inline-block;
+    width: 150px;
+    text-align: center;
+} 
+
+.lado-direito img, #secao1 img {
+    width: 100%;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+    
+.lado-direito figcaption #secao1 figcaption {
+    margin-top: 5px;
+    font-size: 14px;
+    color: white;
+    transition: color 0.3s;
+    height: 40px;
+    overflow: hidden;
+}
+
+.lado-direito img:hover, #secao1 img:hover {
+    box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: 600px) {
+    #secao1 figure, .lado-direito figure {
+        width: 45%;
+        margin: 10px 2.5%;
+    }
+
+    ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #barra-buscar {
+        width: 90%;
+    }
+}
+
+.desativado {
+    color: rgb(250, 250, 250);
+    pointer-events: auto;
+    text-decoration: line-through;
+}

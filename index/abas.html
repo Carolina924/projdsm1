@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <title>Formulário Abas</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+
+<link rel="stylesheet" href="../style/abas.css">
+<link rel="stylesheet" href="../style/cadastro-postal.css">
+<link rel="stylesheet" href="../style/grafico.css">
+<link rel="stylesheet" href="../style/tabela.css">
+<link rel="stylesheet" href="../style/carousel.css">
+<link rel="stylesheet" href="../style/estudantil.css">
+
+</head>
+<body>
+
+<div class="container">
+  <!-- <h2>Abas Dinâmicas</h2> -->
+  <ul class="nav nav-tabs">
+    <li class="active"><a data-toggle="tab" href="#abertura">Abertura</a></li>
+    <li><a data-toggle="tab" href="#menu1">Dados Pessoais</a></li>
+    <li><a data-toggle="tab" href="#menu2">Dados Estudantis</a></li>
+    <li><a data-toggle="tab" href="#menu3">Dados Postais</a></li>
+    <li><a data-toggle="tab" href="#menu4">Tabela Dinâmica</a></li>
+    <li><a data-toggle="tab" href="#menu5">Carrousel</a></li>
+    <li><a data-toggle="tab" href="#menu6">Gráficos Dinâmicos</a></li>
+    <li><a data-toggle="tab" href="#menu7">LandPage do Projeto</a></li>
+    <li><a data-toggle="tab" href="#menu8">Localização</a></li>
+  </ul>
+
+  <nav>
+    <a href="index/cadastro-postal.html"></a>
+    <a href="index/carousel.html"></a>
+    <a href="index/grafico.html"></a>
+    <a href="index/tabela.html"></a>
+  </nav>
+
+  <div class="tab-content">
+    <div id="abertura" class="tab-pane fade in active">
+      <h2 style="text-align: center; font-size: xx-large;">Abertura do Projeto Abas </h2> 
+      <h1>Bem-vindo ao Projeto Abas!</h1>
+      <p>Explore o conteúdo navegando pelas abas.</p>
+      <img src="../imagem/noticias.gif" alt="Abertura" style="width:100%;max-width:700px; ">        
+    </div>
+
+    <div id="menu1" class="tab-pane fade">
+      <figure>
+        <!-- <img src="./images/mapa.png" alt="Mapa de Localização" style="width:100%;max-width:600px"> -->
+        <img src="../imagem/cadastro.png" alt="" style="width:100%;max-width:1000px; ">  
+        <figcaption>Figura 1: Dados Pessoais do Aluno</figcaption>  
+      </figure>
+    </div>
+
+    <div id="menu2" class="tab-pane fade">
+      <h3>DADOS ESTUDANTIL</h3>
+
+              <div class="container mt-4 mb-5">
+        <div class="box p-4 shadow rounded bg-white">
+
+            <h1 class="text-center mb-4">Cadastro Estudantil</h1>
+
+            <form>
+
+                <h4 class="mt-3">Dados Pessoais</h4>
+                <div class="row g-3 mt-1">
+
+                    <div class="col-12">
+                        <label class="form-label">Nome Completo</label>
+                        <input type="text" class="form-control" required>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Data de Nascimento</label>
+                        <input type="date" class="form-control" required>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">CPF</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">RG</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Gênero</label>
+                        <select class="form-select">
+                            <option value="">Selecione...</option>
+                            <option>Feminino</option>
+                            <option>Masculino</option>
+                            <option>Não-binário</option>
+                            <option>Outro</option>
+                            <option>Prefiro não informar</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Telefone</label>
+                        <input type="tel" class="form-control">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">E-mail</label>
+                        <input type="email" class="form-control">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Nome da Mãe</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Nome do Pai</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Nome do Responsável</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                </div>
+
+                <hr class="my-4">
+
+                <h4 class="mt-3">Informações Escolares</h4>
+                <div class="row g-3 mt-1">
+
+                    <div class="col-md-4">
+                        <label class="form-label">Série / Ano</label>
+                        <select class="form-select">
+                            <option>1º Ano</option>
+                            <option>2º Ano</option>
+                            <option>3º Ano</option>
+                            <option>4º Ano</option>
+                            <option>5º Ano</option>
+                            <option>6º Ano</option>
+                            <option>7º Ano</option>
+                            <option>8º Ano</option>
+                            <option>9º Ano</option>
+                            <option>1º Ano Médio</option>
+                            <option>2º Ano Médio</option>
+                            <option>3º Ano Médio</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Turno</label>
+                        <select class="form-select">
+                            <option>Manhã</option>
+                            <option>Tarde</option>
+                            <option>Noite</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Número de Matrícula</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Número da Chamada</label>
+                        <input type="number" class="form-control">
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Turma</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Escola de Origem</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                </div>
+
+                <hr class="my-4">
+
+                <h4 class="mt-3">Endereço</h4>
+                <div class="row g-3 mt-1">
+
+                    <div class="col-12">
+                        <label class="form-label">Rua</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-2">
+                        <label class="form-label">Número</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Bairro</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-3">
+                        <label class="form-label">Cidade</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-3">
+                        <label class="form-label">Estado</label>
+                        <select class="form-select">
+                            <option value="">Selecione...</option>
+                            <option>SP</option>
+                            <option>RJ</option>
+                            <option>MG</option>
+                            <option>BA</option>
+                            <option>RS</option>
+                            <option>PR</option>
+                            <option>SC</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">CEP</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                </div>
+
+                <div class="col-12 mt-4">
+                    <button class="btn btn-primary w-100">Cadastrar Aluno</button>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+
+    </div>
+
+    <div id="menu3" class="tab-pane fade">
+      <h3>Dados Postais</h3>
+              <header>
+                <h1>Cadastro Postal</h1>
+              </header>
+
+              <main>
+                <section class="top-section">
+                  <!-- Remetente -->
+                    <div class="box remetente">
+                            <h2>Remetente</h2>
+                        <form>
+                            <label>Nome completo:</label>
+                            <input type="text" name="nome_remetente">
+
+                            <label>Endereço:</label>
+                            <input type="text" name="endereco_remetente">
+
+                            <div class="linha-endereço">
+                                <div class="campo">
+                                    <label>N</label>
+                                    <input type="text" name="numero_remetente">
+                                </div>
+
+                                <div class="campo">
+                                    <label>Bairro:</label>
+                                    <input type="text" name="bairro_remetente">
+                                </div>
+                    </div>
+
+                        <label>CEP:</label>
+                        <input type="text" name="cep_remetente">
+                    
+
+                        <label for="estado_destinatario">Estado do Destinatário</label>
+                        <select id="estado_destinatario" name="estado_destinatario">
+                            <option value="">Selecione...</option>
+                            <option value="AC">Acre</option>
+                            <option value="AL">Alagoas</option>
+                            <option value="Ap">Amapá</option>
+                            <option value="AM">Amazonas</option>
+                            <option value="BA">Bahia</option>
+                            <option value="CE">Ceará</option>
+                            <option value="DF">Distrito Federal</option>
+                            <option value="ES">Espírito Santo</option>
+                            <option value="GO">Goiás</option>
+                            <option value="MA">Maranhão</option>
+                            <option value="MT">Mato Grosso</option>
+                            <option value="MS">Mato Grosso do Sul</option>
+                            <option value="MG">Minas Gerais</option>
+                            <option value="PA">Pará</option>
+                            <option value="PB">Paraíba</option>
+                            <option value="PR">Paraná</option>
+                            <option value="PE">Pernanbuco</option>
+                            <option value="PI">Piauí</option>
+                            <option value="RJ">Rio de Janeiro</option>
+                            <option value="RN">Rio Grande do Norte</option>
+                            <option value="RS">Rio Grande do Sul</option>
+                            <option value="RO">Rondônia</option>
+                            <option value="RR">Roraima</option>
+                            <option value="SC">Santa Catarina</option>
+                            <option value="SP">São Paulo</option>
+                            <option value="SE">Sergipe</option>
+                            <option value="TO">Tocantins</option>
+                        </select>
+
+                        <label>Cidade:</label>
+                        <input type="text" name="cidade_remetente">
+
+
+                    </form>
+                  </div>
+
+                  <!-- Destinatário -->
+                  <div class="box destinatario">
+                    <h2>Destinatário</h2>
+                    <form>
+                      <label>Nome completo:</label>
+                      <input type="text" name="nome_destinatario">
+
+                      <label>Endereço:</label>
+                      <input type="text" name="endereco_destinatario">
+
+                        <div class="linha-endereco">
+                            <div class="campo">
+                                <label>N</label>
+                                <input type="text" name="numero_remetente">
+                            </div>
+
+                            <div class="campo">
+                                <label>Bairro:</label>
+                                <input type="text" name="bairro_destinatario">
+                            </div>
+                        </div>
+
+                                <label>CEP:</label>
+                                <input type="text" name="cep_destinatario">
+                            
+                <label for="estado_destinatario">Estado do Destinatário</label>
+                                <select id="estado_destinatario" name="estado_destinatario">
+                                    <option value="">Selecione...</option>
+                                    <option value="AC">Acre</option>
+                                    <option value="AL">Alagoas</option>
+                                    <option value="Ap">Amapá</option>
+                                    <option value="AM">Amazonas</option>
+                                    <option value="BA">Bahia</option>
+                                    <option value="CE">Ceará</option>
+                                    <option value="DF">Distrito Federal</option>
+                                    <option value="ES">Espírito Santo</option>
+                                    <option value="GO">Goiás</option>
+                                    <option value="MA">Maranhão</option>
+                                    <option value="MT">Mato Grosso</option>
+                                    <option value="MS">Mato Grosso do Sul</option>
+                                    <option value="MG">Minas Gerais</option>
+                                    <option value="PA">Pará</option>
+                                    <option value="PB">Paraíba</option>
+                                    <option value="PR">Paraná</option>
+                                    <option value="PE">Pernanbuco</option>
+                                    <option value="PI">Piauí</option>
+                                    <option value="RJ">Rio de Janeiro</option>
+                                    <option value="RN">Rio Grande do Norte</option>
+                                    <option value="RS">Rio Grande do Sul</option>
+                                    <option value="RO">Rondônia</option>
+                                    <option value="RR">Roraima</option>
+                                    <option value="SC">Santa Catarina</option>
+                                    <option value="SP">São Paulo</option>
+                                    <option value="SE">Sergipe</option>
+                                    <option value="TO">Tocantins</option>
+                                </select>
+
+
+                      <label>Cidade:</label>
+                      <input type="text" name="cidade_destinatario">
+
+                    </form>
+                  </div>
+                </section>
+
+                <!-- Declaração -->
+                <section class="declaracao">
+                  <h2>Declaração de Conteúdo e Valor</h2>
+
+                  <label>Descrição do conteúdo:</label>
+                  <textarea name="descricao"></textarea>
+
+                <div class="linha">
+                    <div class="campo">
+                        <label>Valor declarado (R$):</label>
+                        <input type="number" name="valor" placeholder="ex:1.00">
+                    </div>
+                
+
+                    <div class="campo">
+                        <label>Tipo de Encomenda;</label>
+                            <select name="tipo_encomenda">
+                                <option value="Selecione...">Selecione...</option>
+                                <option value="carta_simples">Carta Simples</option>
+                                <option value="carta_registrada">Carta Registrada com AR</option>
+                                <option value="sedex">Sedex</option>
+                                <option value="pac">Pac</option>
+                            </select>
+                    </div>
+                </div>
+
+
+                  <label>Observações:</label>
+                  <textarea name="observacoes" rows="5" placeholder="Digite aqui informações adicionais sobre a encomenda..."></textarea>
+
+
+                  <div class="campo">
+                            <label>Tipo de Embalagem</label>
+                            <select name="tipo_embalagem">
+                                <option value="Selecione...">Selecione...</option>
+                                <option value="caixa_p">Caixa P</option>
+                                <option value="caixa_m">Caixa M</option>
+                                <Option value="caixa_g">Caixa G</Option>
+                                <option value="envelope_medio">Envelope Medio</option>
+                                <option value="envelope_grande">Envelope Grande</option>
+                                <option value="embalagem_propria">Embalagem Propria</option>
+                            </select>
+
+                        <div class="linha-dimensoes">
+                            <div class="campo">
+                                <label for="altura">Altura (cm):</label>
+                                <input type="number" id="altura" name="altura">
+                            </div>
+
+                            <div>
+                                <label for="largura">Largura (cm):</label>
+                                <input type="number" id="largura" name="altura">
+                            </div>
+
+                            <div>
+                                <label for="comprimento">Comprimento (cm):</label>
+                                <input type="number" id="comprimento" name="comprimento">
+                            </div>
+                        </div>
+
+                  </div>
+
+                  <button type="submit">Salvar Dados</button>
+                </section>
+              </main>
+            </body>
+
+                </div>
+
+
+    <div id="menu4" class="tab-pane fade">
+      <h3>Tabela Dinâmica</h3>
+                <h1>Lista de HQs</h1>
+          <table id="tabela-hqs">
+            <thead>
+              <tr>
+                <th>Titulo</th>
+                <th>Paginas</th>
+                <th>Editora</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+    </div>
+
+      <div id="menu5" class="tab-pane fade">
+           <h3>Carrousel</h3>
+            <header>
+                <h1>Carousel</h1>
+            </header>
+
+             <section class="page">
+                <div class="container">
+
+                  <!-- Vingadores -->
+                  <div id="carouselVingadores" class="carousel slide carousel-container" data-bs-ride="carousel">
+                            <h3>Vingadores</h3>
+                            <div id="carousel-indicators"></div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="row">
+                            </div>
+                        </div>
+                    </div>
+
+                  </div>
+
+                  <!-- Quarteto Fantástico -->
+                  <div id="carouselQuarteto" class="carousel slide carousel-container" data-bs-ride="carousel">
+                    <h3>Quarteto Fantástico</h3>
+                    <div class="carousel-indicators">
+                    </div>
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <div class="row">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- X-Men -->
+                  <div id="carouselXmen" class="carousel slide carousel-container" data-bs-ride="carousel">
+                    <h3>X-Men</h3>
+                    <div class="carousel-indicators">
+                    </div>
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <div class="row">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </section>
+
+
+      </div>   
+      
+      <div id="menu6" class="tab-pane fade">
+        <h3>Gráficos Dinâmicos</h3>
+
+            <header>
+        <h1>Dashboard de Notas</h1>
+    </header>
+
+    <div class="dashboard">
+        <div class="grafico-container">
+        <h2>Gráfico de Barras</h2>
+        <canvas id="graficoBarras1"></canvas>
+        </div>
+
+        <div class="grafico-container">
+        <h2>Gráfico de Pizza</h2>
+        <canvas id="graficoPizza2"></canvas>
+        </div>
+
+        <div class="grafico-container">
+        <h2>Gráfico de Linhas</h2>
+        <canvas id="graficoLinhas3"></canvas>
+        </div>
+
+        <div class="grafico-container">
+            <h2>Gráfico Radar</h2>
+            <canvas id="graficoRadar4"></canvas>
+        </div>
+
+        <div class="grafico-container">
+            <h2>Gráfico Doughnut</h2>
+            <canvas id="graficoDoughnut5"></canvas>
+        </div>
+
+        <div class="grafico-container">
+            <h2>Gráfico Varias Linhas</h2>
+            <canvas id="graficoscatter6"></canvas>
+        </div>
+
+    </div>
+      </div>
+
+    <div id="menu7" class="tab-pane fade">
+      <h3>LandPage do Projeto</h3>
+              <header class="header">
+          <h1>Bem-vindo ao HQ COMIC WEBSITE</h1>
+          <nav id="barra-buscar"> 
+              <form action="#" method="get">
+                <input type="search" name="q" placeholder="Buscar...">
+                <button type="submit">🔍</button>
+              </form>
+            </nav>
+
+      
+            <figure>
+                <img src="../imagem/projeto/logo_200x200.png" alt="Foto normal" >
+            </figure>
+
+        </header>
+
+
+            <nav id="menu">
+              <ul>
+                <li> <a href="#titulos">Titulos</a> </li>
+                <li> <a href="editoras">Editoras</a> </li>
+                <li> <a href="sobre">Sobre</a> </li>
+                <li> <a href="entrar">Entrar</a></li>
+              </ul>
+            </nav>
+
+        <section id="secao">
+            <H2>HQ EM DESTAQUE</H2>
+
+              <div class="container">
+
+                  <div class="lado-direito">
+
+                    <figure class="img1">
+                      <img src="../imagem/projeto/gua.jpeg" alt="brilho">
+                      <figcaption>GUARDÕES DA GALAXIA</figcaption>
+                    </figure>
+
+                    <figure>
+                      <img src="../imagem/projeto/ving.jpeg" alt="brilho">
+                        <figcaption>VINGADORES</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="../imagem/projeto/OIP.webp" alt="brilho">
+                        <figcaption>HOMEM ARANHA</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="../imagem/projeto/capitão.jpg" alt="brilho">
+                        <figcaption>CAPITÃO AMERICA</figcaption>
+                    </figure>
+                  </div>
+                </div>
+        </section>
+          
+
+        <section id="secao1"> 
+            <h2>ÚLTIMAS CAPAS ADCIONADAS</h2>
+
+                <figure>
+                  <img src="../imagem/projeto/capitão.jpg" alt="brilho">
+                  <figcaption>THE INCREDIBLE</figcaption>
+                </figure>
+          
+                <figure>
+                  <img src="../imagem/projeto/thor.webp" alt="brilho">
+                  <figcaption>THOR</figcaption>
+                </figure>
+
+
+                <figure>
+                  <img src="../imagem/projeto/xmen.webp" alt="brilho">
+                  <figcaption>X-MEN</figcaption>
+                </figure>
+
+
+                <figure>
+                  <img src="../imagem/projeto/pant.webp" alt="">
+                  <figcaption>PANTERA NEGRA</figcaption>
+                </figure>
+
+         </section>
+
+
+    </div>
+
+    <div id="menu8" class="tab-pane fade">
+        <div class="row">
+            <div class="col-md-12">
+                <h3 class="text-center">Praia do Pequea - IlhaBela</h3>
+                <div class="text-center" style="margin-bottom: 20px;"> </div>
+                <div style="height: 70vh; width: 95vw; margin-left: 30px;" >
+                      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29206.995539557873!2d-45.39545270991666!3d-23.787485016267674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94d2992f573a230f%3A0xe042315e18889afa!2sPraia%20do%20Pequea!5e0!3m2!1spt-BR!2sbr!4v1763403366208!5m2!1spt-BR!2sbr" 
+                        style="border:0; border-radius:5px; width:100%; height:70vh; display:block; margin:0 auto;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                      </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+  </div>
+</div>
+        <script src="../script/grafico.js"></script>
+        <script src="../script/tabela.js"></script>
+        <script src="../script/carousel.js"></script>
+
+</body>
+</html>
+
+

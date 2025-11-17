@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../Cadastro Postal"
+		},
+		{
+			"path": "../../grafico"
+		},
+		{
+			"path": "../../grafico/grafico"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "ABAS"
+	}
+}
